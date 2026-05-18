@@ -39,6 +39,7 @@ resource "proxmox_virtual_environment_vm" "this" {
     datastore_id = var.config.disk_datastore_id
     import_from  = var.image_id
     interface    = var.config.disk_interface
+    size         = var.config.disk_size
   }
 
   initialization {

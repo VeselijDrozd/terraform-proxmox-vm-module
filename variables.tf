@@ -33,6 +33,7 @@ variable "config" {
     memory_floating             = number
     disk_datastore_id           = string
     disk_interface              = string
+    disk_size                   = optional(number)
     initialization_datastore_id = string
     ipv4_address                = string
     username                    = string
